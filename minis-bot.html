@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minis Bot — Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background: #fff;
+            padding: 0 20px;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 48px 0 80px; }
+        .eyebrow { color: #0066cc; font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 8px; }
+        h1 { font-size: 34px; font-weight: 700; margin-bottom: 12px; }
+        .lead { font-size: 18px; color: #6e6e73; margin-bottom: 32px; }
+        h2 { font-size: 22px; font-weight: 600; margin-top: 36px; margin-bottom: 12px; }
+        h3 { font-size: 17px; font-weight: 600; margin-top: 22px; margin-bottom: 6px; }
+        p, li { font-size: 16px; margin-bottom: 12px; }
+        ul, ol { padding-left: 24px; margin-bottom: 16px; }
+        li { margin-bottom: 6px; }
+        .card { background: #f5f5f7; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+        .card p:last-child { margin-bottom: 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+        .tile { background: #f5f5f7; border-radius: 12px; padding: 16px 18px; }
+        .tile h3 { margin-top: 0; }
+        .tile p { font-size: 15px; color: #6e6e73; margin-bottom: 0; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .contact { margin-top: 40px; padding-top: 24px; border-top: 1px solid #e5e5e5; }
+        @media (prefers-color-scheme: dark) {
+            body { background: #1c1c1e; color: #f5f5f7; }
+            .lead, .tile p { color: #98989d; }
+            .card, .tile { background: #2c2c2e; }
+            a { color: #2997ff; }
+            .eyebrow { color: #2997ff; }
+            .contact { border-top-color: #3a3a3c; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<p class="eyebrow">Minis Bot</p>
+<h1>Support</h1>
+<p class="lead">Minis Bot is a local-first AI agent for iPhone and iPad. Your chats, memories and files stay on your device, while tasks run on your own computers and servers over SSH.</p>
+
+<div class="card">
+    <p><strong>Need help?</strong> Email <a href="mailto:dev@openminis.app">dev@openminis.app</a>. Please tell us your iPhone or iPad model, iOS version, Minis Bot version and what you were doing when the problem happened.</p>
+</div>
+
+<h2>What you need</h2>
+<ul>
+    <li>An iPhone or iPad on iOS / iPadOS 16 or later</li>
+    <li>An AI provider: your own API key (Anthropic Claude, OpenAI GPT, Google Gemini, xAI Grok, DeepSeek, Kimi, OpenRouter or any OpenAI-compatible endpoint), or a Claude / OpenAI Codex subscription account</li>
+    <li>Optional: one or more computers or servers you can reach over SSH — a Mac with Apple silicon (System Settings › General › Sharing › Remote Login), a Linux PC or server, or a Windows (x64) PC with OpenSSH Server</li>
+</ul>
+
+<h2>Getting started</h2>
+<ol>
+    <li><strong>Add an AI provider</strong> — follow the onboarding, or open Settings › Providers, tap Add Provider and enter your API key or sign in.</li>
+    <li><strong>Add your servers or computers</strong> — open Settings › Computers and tap Add Computer over SSH. Enter the address, user name and password or key. Nothing needs to be installed on the server or computer beforehand; Minis Bot handles the rest automatically.</li>
+    <li><strong>Start a chat</strong> — type a request or hold to talk. The agent can run commands on your computer or server, use the built-in browser, read your skills, and use iPhone features you allow, such as Health, Calendar, HomeKit or Location.</li>
+</ol>
+
+<h2>How Minis Bot works</h2>
+<div class="grid">
+    <div class="tile">
+        <h3>Local-first data</h3>
+        <p>Conversations, messages, memories and files are stored on your iPhone or iPad. API keys, passwords and SSH keys live in the iOS Keychain. No account is required and no data is collected.</p>
+    </div>
+    <div class="tile">
+        <h3>Your own servers</h3>
+        <p>Add Macs, Linux computers and servers, or Windows PCs over SSH. No client, Docker or Python setup is needed on them — connect and let Minis Bot prepare its isolated environment automatically.</p>
+    </div>
+    <div class="tile">
+        <h3>Servers stand by for each other</h3>
+        <p>Put several servers in a group. When one keeps failing or reaches the timeout limit, the chat switches to the next (Fallback) or another at random (Load Balance). Since chats and files stay on your iPhone, servers need no syncing or backups between them.</p>
+    </div>
+    <div class="tile">
+        <h3>Your iPhone's capabilities</h3>
+        <p>With your permission, commands on your server can use Health, Calendar, Reminders, Contacts, Photos, HomeKit, Location, Vision, Speech and Weather through your iPhone.</p>
+    </div>
+</div>
+
+<h2>Frequently asked questions</h2>
+
+<h3>Where is my data stored?</h3>
+<p>Your chats, messages, memories, skills, settings and attachments are stored on your iPhone or iPad. They are not uploaded to any Minis Bot server. Files you create on a computer or server stay on that machine.</p>
+
+<h3>Do I have to install anything on my server or computer?</h3>
+<p>No manual installation is needed. As long as SSH is enabled and reachable, Minis Bot connects and prepares its isolated execution environment automatically — there is no client app, Docker, Python or developer setup to do.</p>
+
+<h3>What happens if one of my servers goes offline?</h3>
+<p>If the server belongs to a group, the chat switches to another server in the group after repeated failures or timeouts — according to the group's order (Fallback) or at random (Load Balance). Because your conversation and files remain on your iPhone, you can simply continue on another server, with no data backup needed between servers.</p>
+
+<h3>Can I use Minis Bot without a computer or server?</h3>
+<p>Yes. You can choose Set Up Later during onboarding and still chat, use the built-in browser, skills, MCP servers, memories and iPhone capabilities. Adding your own server unlocks running commands, scripts and projects on it.</p>
+
+<h3>How do I connect from outside my home network?</h3>
+<p>Turn on the built-in Tailscale node in Settings and sign in with your browser, or use any network path that reaches your server. Phone Network lets commands on your computer reach services only your iPhone can see.</p>
+
+<h3>Can I use my own API key?</h3>
+<p>Yes. Minis Bot works with your own API keys or Claude / OpenAI Codex subscription accounts. Requests go directly from your device to the provider you choose.</p>
+
+<h3>How do I back up or move my data?</h3>
+<p>Create an encrypted .minisbak backup from Settings › Backup &amp; Restore and save it wherever you like — Files, iCloud Drive, a network disk, and so on. You can restore it on the same or another device.</p>
+
+<h3>How do I delete my data?</h3>
+<p>Delete individual chats and files inside the app, remove provider or server credentials in Settings, delete any exported backup files, or delete the app to remove all local data.</p>
+
+<h3>Is my data private?</h3>
+<p>Minis Bot does not collect any data and does not operate servers that store your data. Read the full <a href="minis-bot-privacy-policy.html">Minis Bot Privacy Policy</a>.</p>
+
+<div class="contact">
+    <h2>Contact</h2>
+    <p>Questions, bug reports or feature requests:</p>
+    <p><a href="mailto:dev@openminis.app">dev@openminis.app</a></p>
+    <p><a href="https://github.com/OpenMinis" target="_blank" rel="noopener">github.com/OpenMinis</a></p>
+    <p><a href="minis-bot-privacy-policy.html">Privacy Policy</a></p>
+</div>
+
+</div>
+</body>
+</html>

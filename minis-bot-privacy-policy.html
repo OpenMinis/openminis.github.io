@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minis Bot - Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background: #fff;
+            padding: 0 20px;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 48px 0 80px; }
+        h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+        .effective-date { color: #86868b; font-size: 14px; margin-bottom: 40px; }
+        h2 { font-size: 22px; font-weight: 600; margin-top: 36px; margin-bottom: 12px; }
+        h3 { font-size: 17px; font-weight: 600; margin-top: 24px; margin-bottom: 8px; }
+        p, li { font-size: 16px; margin-bottom: 12px; }
+        ul { padding-left: 24px; margin-bottom: 16px; }
+        li { margin-bottom: 6px; }
+        .highlight { background: #f5f5f7; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+        .highlight p:last-child { margin-bottom: 0; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+        th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e5e5; }
+        th { font-weight: 600; background: #f5f5f7; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .contact { margin-top: 40px; padding-top: 24px; border-top: 1px solid #e5e5e5; }
+        @media (prefers-color-scheme: dark) {
+            body { background: #1c1c1e; color: #f5f5f7; }
+            .highlight { background: #2c2c2e; }
+            th { background: #2c2c2e; }
+            th, td { border-bottom-color: #3a3a3c; }
+            a { color: #2997ff; }
+            .contact { border-top-color: #3a3a3c; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p class="effective-date">Effective Date: December 19, 2026</p>
+
+<div class="highlight">
+    <p><strong>Minis Bot is local-first: we do not operate any servers that store your data, and we do not collect, store, transmit, or process any of your personal data.</strong> Your chats, memories, files, keys and credentials remain on your device. When you add your own computers or servers, your device connects to them directly. This policy explains how data flows when you choose to use those computers, servers and third-party AI providers.</p>
+</div>
+
+<h2>1. Overview</h2>
+<p>Minis Bot is an AI agent app for iPhone and iPad. Your conversations, memories, skills and files live on your device. When the agent needs to execute a task, it runs commands on computers or servers that you add yourself over SSH, and uses AI providers that you configure with your own API key or account.</p>
+<p>We do not operate any backend for your conversations, files or agent tasks, we do not require an account, and we have no ability to access your data.</p>
+
+<h2>2. Data We Collect</h2>
+<p><strong>None.</strong> Minis Bot does not collect any personal data. We do not use analytics SDKs, advertising frameworks, crash reporting services or any other tracking mechanisms, and we do not operate servers that receive your data.</p>
+
+<h2>3. Data Stored on Your Device</h2>
+<p>The following data is created and stored locally on your device only:</p>
+<ul>
+    <li><strong>Chat sessions, messages and conversations</strong> — your history with the agent and AI providers</li>
+    <li><strong>Attachments, workspace files and media</strong> — files, images, audio and videos you share or create in Minis Bot</li>
+    <li><strong>Memories, skills and soul settings</strong> — stored as plain Markdown and preferences on your device</li>
+    <li><strong>API credentials</strong> — AI provider API keys and OAuth tokens, stored in the iOS Keychain</li>
+    <li><strong>Computer and server credentials</strong> — addresses, user names, passwords, SSH private keys and host key fingerprints for the computers and servers you add, stored in the iOS Keychain</li>
+    <li><strong>Network disk and MCP server settings</strong> — connection details and credentials you enter, stored on your device</li>
+    <li><strong>App preferences and log files</strong> — settings, configuration choices and diagnostic logs kept locally for your own troubleshooting</li>
+</ul>
+<p>You can delete any of this data at any time from within the app or by deleting the app.</p>
+
+<h2>4. Your Computers and Servers</h2>
+<p>Minis Bot runs the agent's commands on computers or servers that you add yourself (for example a Mac with Apple silicon, a Linux PC or server, or a Windows PC). Your device connects to them <strong>directly over SSH</strong>.</p>
+<ul>
+    <li>Commands, prompts, files and data needed to carry out a task are sent directly from your device to the computer or server you choose.</li>
+    <li>Files created or changed on a computer or server remain on that computer or server; they are not sent to us.</li>
+    <li>Minis Bot verifies the computer's host key and stores its fingerprint, and asks for your permission before running commands according to your permission settings.</li>
+    <li>Data stored on your computers and servers, and the security of those machines, are controlled by you and governed by your own arrangements.</li>
+    <li>Computer Screen shows the terminal of the computer or server selected for a chat on your device only.</li>
+</ul>
+
+<h2>5. iPhone Capabilities Shared with the Agent</h2>
+<p>With your permission, the agent running on your computer or server can use Apple frameworks through your iPhone, such as Health, Calendar, Reminders, Contacts, Photos, HomeKit, Location, Vision, Speech and Weather. Each capability requires your explicit iOS permission and can be turned off at any time in iOS Settings or in Minis Bot's permission settings.</p>
+<p>This data is only used to answer your request and may be sent to the AI provider you selected, or to the computer or server you chose for that chat, when you explicitly use the relevant feature. Health data is never used for advertising, marketing or data mining, and is never shared with any party other than the services you choose.</p>
+
+<h2>6. Third-Party AI Providers</h2>
+<p>When you configure an AI provider and use it in a conversation, the following data may be sent <strong>directly from your device</strong> to that provider's servers to generate responses:</p>
+<ul>
+    <li>Your chat messages and the conversation history needed for the current request</li>
+    <li>Files, images and documents you attach to the conversation</li>
+    <li>Information from the iPhone capabilities you explicitly authorize when using agent features</li>
+</ul>
+
+<div class="highlight">
+    <p><strong>Important:</strong> This data is sent directly from your device or your own computer to the third-party provider. It does not pass through any Minis Bot servers. We never see, access or store this data.</p>
+</div>
+
+<h3>Supported Third-Party AI Providers</h3>
+<table>
+    <tr><th>Provider</th><th>Privacy Policy</th></tr>
+    <tr><td>Anthropic (Claude)</td><td><a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">anthropic.com/legal/privacy</a></td></tr>
+    <tr><td>OpenAI (GPT, Codex)</td><td><a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a></td></tr>
+    <tr><td>Google (Gemini)</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
+    <tr><td>xAI (Grok)</td><td><a href="https://x.ai/legal/privacy-policy" target="_blank" rel="noopener">x.ai/legal/privacy-policy</a></td></tr>
+    <tr><td>DeepSeek</td><td><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" target="_blank" rel="noopener">deepseek.com privacy policy</a></td></tr>
+    <tr><td>Moonshot AI (Kimi)</td><td><a href="https://platform.moonshot.ai/docs/agreement/privacy-policy" target="_blank" rel="noopener">platform.moonshot.ai privacy policy</a></td></tr>
+    <tr><td>OpenRouter</td><td><a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">openrouter.ai/privacy</a></td></tr>
+    <tr><td>Custom Endpoints</td><td>Governed by the respective provider's own policies</td></tr>
+</table>
+<p>You choose which provider to use and can remove any provider and its stored credentials at any time. Each provider's own privacy policy governs how it handles data sent to its services.</p>
+
+<h2>7. iCloud Sync</h2>
+<p>If you enable iCloud sync, the computers and groups you add — including their order, passwords and keys — as well as your providers, settings and other selected data may be synced across your own devices through Apple's iCloud/CloudKit. This data is transmitted and stored according to <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. We do not have access to your iCloud data.</p>
+
+<h2>8. Phone Network, Network Disks and MCP Servers</h2>
+<ul>
+    <li><strong>Phone Network</strong> — when enabled, connections from your computer or server that match your rules can go out from your iPhone instead, to services only your iPhone can reach (apps on it, its Wi-Fi network or its VPN). Rules are applied on your device, and traffic is not stored by us.</li>
+    <li><strong>Network Disks</strong> — you may add WebDAV, SMB, SFTP, S3 or FTP servers as read-only disks for the file tools and chat media. Connection details and credentials stay on your device; files are read directly from the server you chose.</li>
+    <li><strong>MCP Servers</strong> — you may connect Model Context Protocol servers for extra tools. Those servers are third parties you configure, and data sent to them is governed by their own policies.</li>
+</ul>
+
+<h2>9. Backups</h2>
+<p>Minis Bot can create an encrypted backup file (.minisbak) containing your chats, settings, memories, skills and computer/server configuration. The backup is created on your device and is stored or exported only to destinations you choose (for example the Files app, a network disk or a location you select). We do not receive your backups.</p>
+
+<h2>10. Tracking and Analytics</h2>
+<p>Minis Bot does not track you. We do not use any analytics SDKs, advertising frameworks, crash reporting services or any other tracking mechanisms. We do not collect device identifiers, usage statistics or behavioral data.</p>
+
+<h2>11. Children's Privacy</h2>
+<p>Minis Bot is not directed at children under 17. We do not knowingly collect any data from anyone, including children.</p>
+
+<h2>12. Data Retention and Deletion</h2>
+<p>All data is stored locally on your device, your own computers and servers, and the third-party services you configure. You have full control over it:</p>
+<ul>
+    <li>Delete individual chats and files from within Minis Bot</li>
+    <li>Remove provider, computer, server, network disk and MCP credentials from Settings</li>
+    <li>Delete backups and exported files from wherever you saved them</li>
+    <li>Delete all app data by deleting the app</li>
+</ul>
+<p>Data on your own computers and servers is controlled by you. For data already sent to third-party AI providers or MCP servers, please refer to their privacy policies for their retention and deletion practices.</p>
+
+<h2>13. Changes to This Policy</h2>
+<p>We may update this privacy policy from time to time. Changes will be posted on this page with an updated effective date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+<div class="contact">
+    <h2>14. Contact</h2>
+    <p>If you have questions about this privacy policy, please contact us at:</p>
+    <p><a href="mailto:dev@openminis.app">dev@openminis.app</a></p>
+    <p><a href="https://github.com/OpenMinis" target="_blank" rel="noopener">github.com/OpenMinis</a></p>
+</div>
+
+</div>
+</body>
+</html>
